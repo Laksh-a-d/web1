@@ -1,0 +1,40 @@
+.footer-section {
+  background: #1b1b1b; /* Dark theme footer */
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-section h4 {
+  font-family: 'Merriweather', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.footer-text {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.footer-social .social-icon {
+  color: #fff;
+  font-size: 1.3rem;
+  margin: 0 12px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-social .social-icon:hover {
+  color: #f4a261; /* Accent color */
+  transform: scale(1.2);
+}
+
+.footer-divider {
+  border: 0;
+  border-top: 1px solid #333;
+  margin: 15px 0;
+}
+
+.footer-section p {
+  font-size: 0.9rem;
+  color: #bbb;
+}

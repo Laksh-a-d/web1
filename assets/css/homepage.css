@@ -1,0 +1,128 @@
+/* ✅ Hero Section */
+.hero-section {
+  background: url('../images/hero-bg.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  position: relative;
+  color: #fff;
+  font-family: 'Merriweather', serif;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.animated-text {
+  animation: fadeInDown 1.5s ease-in-out;
+  font-weight: 700;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.btn-custom {
+  background-color: #b87333; /* Copper-like tone */
+  color: #fff;
+  border-radius: 50px;
+  padding: 12px 30px;
+  transition: 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #8a5220;
+  color: #fff;
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+  font-size: 24px;
+  color: #fff;
+  animation: bounce 1.8s infinite;
+}
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(10px); }
+}
+
+/* ✅ Features Section */
+.features-section {
+  background: #f8f4ef;
+}
+.features-section h5 {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.text-custom {
+  color: #b87333;
+}
+
+/* ✅ Collections Section */
+.collection-preview {
+  background: #fff;
+}
+.collection-card {
+  position: relative;
+  height: 250px;
+  border-radius: 15px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+.collection-card:hover {
+  transform: scale(1.05);
+}
+.collection-card .overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.collection-card:hover .overlay {
+  opacity: 1;
+}
+
+/* ✅ Marquee */
+.marquee {
+  background: #b87333;
+  color: #fff;
+  padding: 10px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.marquee span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 15s linear infinite;
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ✅ Responsive Adjustments */
+@media(max-width: 768px) {
+  .hero-section h1 {
+    font-size: 32px;
+  }
+  .collection-card {
+    height: 200px;
+  }
+}

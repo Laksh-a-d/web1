@@ -1,0 +1,285 @@
+/* ---------- Global Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #FAF4F0; /* Soft Beige Background */
+  color: #5E4C43;
+  scroll-behavior: smooth;
+}
+h1, h2, h3 {
+  font-family: 'Merriweather', serif;
+  color: #5E4C43;
+}
+
+/* ---------- Navbar ---------- */
+.custom-navbar {
+  background: rgba(250,244,240,0.95);
+  backdrop-filter: blur(8px);
+  transition: all 0.4s ease;
+}
+
+.custom-navbar .nav-link {
+  color: #5E4C43;
+  font-weight: 500;
+  margin-left: 15px;
+  transition: color 0.3s;
+}
+
+.navbar-brand {
+  color: #C7433E;
+  font-size: 1.4rem;
+}
+.cart-icon {
+  position: relative;
+  font-size: 1.4rem;
+  color: #C7433E;
+  cursor: pointer;
+}
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #C7433E;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* ---------- Preloader ---------- */
+#preloader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: #FAF4F0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.loader {
+  border: 6px solid #F4E9E4;
+  border-top: 6px solid #C7433E;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* ---------- Hero Section ---------- */
+.hero {
+  height: 100vh;
+  background: linear-gradient(120deg, #FAF4F0, #F4E9E4, #FAF4F0);
+  background-size: 300% 300%;
+  animation: bgAnimation 10s ease infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 15px;
+}
+@keyframes bgAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.hero h1 {
+  font-size: 3rem;
+  color: #5E4C43;
+}
+.hero p {
+  font-size: 1.2rem;
+  color: #7A6A63;
+}
+.scroll-indicator i {
+  font-size: 2rem;
+  color: #C7433E;
+  animation: bounce 1.5s infinite;
+}
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(10px); }
+  60% { transform: translateY(5px); }
+}
+
+/* ---------- Marquee ---------- */
+.marquee {
+  background: #F4E9E4;
+  color: #C7433E;
+  font-size: 1.2rem;
+  padding: 10px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.marquee span {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 20s linear infinite;
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+/* ---------- Buttons ---------- */
+.btn-custom {
+  background-color: #C7433E;
+  color: #fff;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Ripple Effect */
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.6);
+  transform: scale(0);
+  animation: ripple 0.6s linear;
+  pointer-events: none;
+}
+@keyframes ripple {
+  to { transform: scale(4); opacity: 0; }
+}
+
+/* ---------- Product Cards ---------- */
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.product-card:hover {
+  transform: translateY(-10px);
+}
+.product-card img {
+  height: 250px;
+  object-fit: cover;
+}
+.price {
+  color: #C7433E;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Carousel controls */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(199, 67, 62, 0.8);
+  border-radius: 50%;
+}
+
+/* ---------- About Section ---------- */
+.about-section {
+  background: #F4E9E4;
+  padding: 60px 20px;
+}
+
+/* ---------- Team Section ---------- */
+.team-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s;
+}
+.team-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.team-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 4px solid #F4E9E4;
+}
+
+/* ---------- Testimonials ---------- */
+.testimonials {
+  background: #FAF4F0;
+  padding: 60px 20px;
+}
+.testimonials blockquote {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #5E4C43;
+}
+.testimonials p {
+  color: #C7433E;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ---------- Contact ---------- */
+.contact-form input,
+.contact-form textarea {
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid #C7433E;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background: #F4E9E4;
+  color: #5E4C43;
+  font-weight: 500;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2rem; }
+  .hero p { font-size: 1rem; }
+}
+.auth-buttons .btn {
+  font-size: 0.9rem;
+  border-radius: 25px;
+  padding: 8px 18px;
+}
+
+.btn-custom {
+  background-color: #f4a261; /* Accent color */
+  color: #fff;
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-custom:hover {
+  background-color: #e76f51;
+}
+
+.btn-outline-light {
+  border: 1px solid #282121;
+  color: #542323;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #000;
+}
+.auth-buttons .btn {
+  font-weight: 500;
+  border-radius: 20px;
+  padding: 6px 14px;
+}
+
+.auth-buttons .btn-custom {
+  background-color: #e76f51;
+  color: #fff;
+  border: none;
+}
+
+.auth-buttons .btn-custom:hover {
+  background-color: #d35400;
+}
